@@ -1,0 +1,26 @@
+<svg width="136" height="136" viewBox="0 0 136 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="135" height="135" rx="34.1131" fill="#9F78FF"/>
+<mask id="mask0_4544_16719" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="136" height="136">
+<rect x="0.5" y="0.5" width="135" height="135" rx="34.1131" fill="#6BE68D"/>
+</mask>
+<g mask="url(#mask0_4544_16719)">
+<path d="M6.46942 154.485C16.1561 124.009 32.0482 145.524 53.4323 158.175L43.5478 226.483L13.3728 229.593L-12.1943 220.999C-16.8538 201.975 -7.30451 189.677 -2.094 186.3C3.1165 182.924 11.2419 169.984 6.46942 154.485Z" fill="black"/>
+<path d="M125.846 145.68C125.846 130.337 119.752 115.623 108.903 104.774C98.054 93.9256 83.3399 87.8308 67.9974 87.8308C52.6549 87.8308 37.9408 93.9256 27.092 104.774C16.2432 115.623 10.1484 130.337 10.1484 145.68L67.9974 145.68L125.846 145.68Z" fill="#EDC95A"/>
+<circle cx="14.9681" cy="14.9681" r="14.9681" transform="matrix(-1 0 0 1 47.4492 58.697)" fill="black"/>
+<circle cx="17.7057" cy="17.7057" r="17.7057" transform="matrix(-1 0 0 1 64.7383 7.94019)" fill="black"/>
+<circle cx="12.3596" cy="12.3596" r="12.3596" transform="matrix(-1 0 0 1 83.7852 7.64355)" fill="black"/>
+<circle cx="17.0818" cy="17.0818" r="17.0818" transform="matrix(-1 0 0 1 106.379 15.2756)" fill="black"/>
+<circle cx="14.9681" cy="14.9681" r="14.9681" transform="matrix(-1 0 0 1 117.867 35.395)" fill="black"/>
+<circle cx="13.7526" cy="13.7526" r="13.7526" transform="matrix(-1 0 0 1 112.148 56.8101)" fill="black"/>
+<circle cx="67.1109" cy="66.5619" r="33.6078" transform="rotate(-180 67.1109 66.5619)" fill="#E77E50"/>
+</g>
+<circle cx="14.9681" cy="14.9681" r="14.9681" transform="matrix(-0.956787 0.29079 0.29079 0.956787 50.3672 42.9985)" fill="black"/>
+<circle cx="14.6507" cy="14.6507" r="14.6507" transform="matrix(-1 0 0 1 64.7383 27.1536)" fill="black"/>
+<circle cx="10.4717" cy="10.4717" r="10.4717" transform="matrix(-1 0 0 1 108.867 32.3611)" fill="black"/>
+<circle cx="14.3012" cy="14.3012" r="14.3012" transform="matrix(-1 0 0 1 108.426 48.7891)" fill="black"/>
+<circle cx="19.212" cy="19.212" r="19.212" transform="matrix(-1 0 0 1 50.0938 28.7583)" fill="black"/>
+<circle cx="17.8676" cy="17.8676" r="17.8676" transform="matrix(-1 0 0 1 99.8203 30.1055)" fill="black"/>
+<circle cx="12.3596" cy="12.3596" r="12.3596" transform="matrix(-1 0 0 1 74.8047 25.6519)" fill="black"/>
+<circle cx="12.3596" cy="12.3596" r="12.3596" transform="matrix(-1 0 0 1 74.8047 36.4294)" fill="black"/>
+<rect x="62.9727" y="87.2522" width="10.2692" height="5.02477" rx="2.13912" fill="#FAF2E6"/>
+</svg>
